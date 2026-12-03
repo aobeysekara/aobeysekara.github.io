@@ -17,7 +17,7 @@ locale                   : "en-GB"
 title                    : "Indi Obeysekara"
 title_separator          : "·"
 name                     : &name "Indi (Asiri) Obeysekara"
-description              : "Tech Lead and Developer · computational physics, HPC, simulation, ML"
+description              : "Software engineering, scientific computing, simulation and AI"
 url                      : "https://aobeysekara.github.io"
 baseurl                  : "/"
 repository               : "aobeysekara/aobeysekara.github.io"
@@ -101,7 +101,7 @@ analytics:
 author:
   name             : "Indi (Asiri) Obeysekara"
   avatar           : "/assets/images/AsiriObeysekara.jpeg"
-  bio              : "Tech Lead · large-scale simulation & AI · ex-CFD/HPC researcher (Imperial)"
+  bio              : "Staff Engineer · software systems, simulation and computational physics"
   location         : "London, UK"
   email            :
   links:
