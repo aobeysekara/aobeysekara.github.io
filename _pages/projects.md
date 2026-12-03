@@ -7,24 +7,26 @@ header:
   overlay_image: /assets/images/japan.jpg
 ---
 
-Selected open-source work and personal projects. The list below is refreshed
-automatically from my public [GitHub profile](https://github.com/aobeysekara) —
-see there for the full set.
+A few personal projects and experiments, from scientific computing to developer tools and collaborative AI systems.
 
-{% if site.data.github_repos %}
-<ul class="taxonomy__index">
-{% for repo in site.data.github_repos %}
-  <li>
-    <a href="{{ repo.url }}">
-      <strong>{{ repo.name }}</strong>
-      {% if repo.language %}<span class="taxonomy__count">{{ repo.language }}</span>{% endif %}
-    </a>
-    {% if repo.description %}<br>{{ repo.description }}{% endif %}
-    {% if repo.stars and repo.stars > 0 %} · ★ {{ repo.stars }}{% endif %}
-  </li>
-{% endfor %}
-</ul>
-{% else %}
-Projects list is being refreshed. In the meantime, browse my work directly on
-[GitHub](https://github.com/aobeysekara).
-{% endif %}
+## [SIMple Harness](https://github.com/aobeysekara/simple-harness)
+
+**Python · SQLite · MCP**
+
+An experiment in helping people and AI agents share useful work across sessions. It records contributions, sources, revision dependencies, reviews and handovers in a durable workspace. I'm interested in how explicit context and evidence can make collaboration more dependable without tying it to a particular model provider.
+
+The project is an experimental alpha. The repository includes a scripted example and describes the limits of its current validation.
+
+## [Phosphor](https://github.com/aobeysekara/phosphor)
+
+**Rust · Terminal tooling**
+
+A keyboard-driven terminal directory browser with fuzzy search, shell integration and an embedded Vim pane. An exploration of terminal interfaces, pseudo-terminals and interactive systems programming.
+
+## [AnalysisTools](https://github.com/aobeysekara/AnalysisTools)
+
+**Python · VTK · Scientific computing**
+
+Research-era tools for extracting quantitative data from serial and parallel numerical simulation outputs and comparing it with experimental measurements. Written for an older VTK environment; retained as a historical research project.
+
+For other experiments and repositories, see [GitHub](https://github.com/aobeysekara).

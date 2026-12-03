@@ -6,7 +6,7 @@ excerpt: "If knowledge can create problems, it is not through ignorance that we 
 header:
   overlay_image: /assets/images/japan.jpg
 intro:
-  - excerpt: "Research background — computational physics, HPC and ML for simulation. **h-index 7 · i10-index 5 · 228 citations** ([Google Scholar](https://scholar.google.com/citations?user=p4oWWqQAAAAJ&hl=en))."
+  - excerpt: "Research background in computational physics, numerical methods and high-performance computing. See [Publications](/publications/) or [Google Scholar](https://scholar.google.com/citations?user=p4oWWqQAAAAJ&hl=en)."
 feature_row:
   - image_path: assets/images/FPC_vort3D.gif
     alt: "CFD"
@@ -21,7 +21,7 @@ feature_row:
     excerpt: "Scalable solvers and adaptive-mesh methods on distributed systems — using HPC to make hard simulations tractable."
   - image_path: /assets/images/ai.jpeg
     title: "Data & ML"
-    excerpt: "Machine learning for generative modelling, classification and ML-augmented physical simulation."
+    excerpt: "An ongoing interest in how data and AI can support scientific modelling, experimentation and analysis."
     url: "https://github.com/aobeysekara"
     btn_label: "GitHub"
     btn_class: "btn--primary"
@@ -31,5 +31,4 @@ feature_row:
 
 {% include feature_row %}
 
-Currently focused on engineering leadership and systems work; research remains
-a continuing interest.
+My current engineering work builds on this research background. I remain interested in numerical methods, reproducibility and the relationship between computational models and physical evidence.
