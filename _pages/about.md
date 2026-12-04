@@ -22,6 +22,6 @@ Outside work, I enjoy exploring new ideas and building [small software projects]
 
 ## Beyond computing
 
-I also enjoy photography and observing the world away from a computer. The photographs below are drawn from the imagery already on this site.
+Outside of computing, I enjoy photography, particularly capturing the natural world and places I visit.
 
-<div class="photo-grid"><figure><img src="{{ '/assets/images/japan.jpg' | relative_url }}" alt="Photograph from the website's Japan collection" loading="lazy"></figure><figure><img src="{{ '/assets/images/yose1.jpg' | relative_url }}" alt="Landscape photograph from the existing website" loading="lazy"></figure></div>
+<div class="photo-grid"><figure><img src="{{ '/assets/images/japan.jpg' | relative_url }}" alt="Photograph taken in Japan" loading="lazy"></figure><figure><img src="{{ '/assets/images/yose1.jpg' | relative_url }}" alt="Landscape photograph" loading="lazy"></figure></div>
