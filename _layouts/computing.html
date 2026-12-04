@@ -11,22 +11,22 @@
 {% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="{{ '/assets/css/computing.css' | relative_url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
 <script defer src="{{ '/assets/js/research-animation.js' | relative_url }}"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead"><div class="shell masthead-inner">
-<a class="brand" href="{{ '/' | relative_url }}"><strong>Asiri (Indi) Obeysekara</strong><small>Engineering &amp; computational science</small></a>
+<a class="brand" href="{{ '/' | relative_url }}">Asiri (Indi) Obeysekara</a>
 <nav aria-label="Main navigation">
 {% assign nav = "Software:/software/,Research:/research/,Publications:/publications/,About:/about/" | split: "," %}
 {% for item in nav %}{% assign pair = item | split: ":" %}<a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>{% endfor %}
 </nav></div></header>
 <main class="shell {% if page.home %}home{% else %}inner{% endif %}" id="main">
 {% if page.home %}{{ content }}{% else %}
-<header class="page-heading"><p class="eyebrow">{{ page.kicker | default: "Engineering / Science / Computation" }}</p><h1>{{ page.title | escape }}</h1>{% if page.intro %}<p class="lead">{{ page.intro | escape }}</p>{% endif %}</header>
-<div class="{% if page.wide %}wide{% else %}prose{% endif %}">{{ content }}</div>
+<header class="page-heading"><h1>{{ page.title | escape }}</h1>{% if page.intro %}<p class="lead">{{ page.intro | escape }}</p>{% endif %}</header>
+<div class="page-content">{{ content }}</div>
 {% endif %}</main>
-<footer><div class="shell footer-inner"><div><strong>Asiri (Indi) Obeysekara</strong><p>Software engineering · Scientific computing · London, UK</p></div><div class="social">{% for link in site.author.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</div></div></footer>
+<footer><div class="shell footer-inner"><span>Asiri Indika Obeysekara · London, UK</span><div class="social">{% for link in site.author.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</div></div></footer>
 </body></html>

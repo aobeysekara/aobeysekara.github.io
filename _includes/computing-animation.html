@@ -1,6 +1,11 @@
 {% assign src = include.src %}{% unless src contains '://' %}{% assign src = src | relative_url %}{% endunless %}
-<figure class="simulation{% if include.hero %} vortex{% endif %}" data-animation data-src="{{ src | escape }}" data-alt="{{ include.alt | escape }}">
-<div class="stage" id="{{ include.id | escape }}"><div class="placeholder"><span aria-hidden="true" class="cross">+</span><span>Numerical simulation</span><span class="animation-status" role="status">Play to view the animation.</span></div></div>
-<figcaption><div class="caption-row"><strong>{{ include.label | escape }}</strong><button class="animation-toggle" type="button" aria-controls="{{ include.id | escape }}" hidden>Play</button></div>
-<p>{{ include.caption | escape }}</p><a href="{{ src | escape }}">Original GIF</a>{% if include.source %} · <a href="{{ include.source | escape }}">IC-FERST applications</a>{% endif %}</figcaption>
+<figure class="simulation" data-animation data-src="{{ src | escape }}" data-alt="{{ include.alt | escape }}">
+  <div class="stage" id="{{ include.id | escape }}">
+    <div class="placeholder"><span class="animation-status" role="status">Select play to view the animation.</span></div>
+  </div>
+  <figcaption>
+    <div class="caption-row"><strong>{{ include.label | escape }}</strong><button class="animation-toggle" type="button" aria-controls="{{ include.id | escape }}" hidden>Play</button></div>
+    {% if include.caption %}<p>{{ include.caption | escape }}</p>{% endif %}
+    <a class="original-link" href="{{ src | escape }}">Original GIF</a>{% if include.source %} · <a href="{{ include.source | escape }}">Source</a>{% endif %}
+  </figcaption>
 </figure>
