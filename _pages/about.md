@@ -4,7 +4,9 @@ title: "About"
 permalink: /about/
 kicker: "A little about me"
 ---
-<div class="about-profile"><img src="{{ '/assets/images/AsiriObeysekara.jpeg' | relative_url }}" alt="Profile portrait" width="144" height="144"><div><strong>Indi (Asiri) Obeysekara</strong><p>Software engineer · Computational physicist</p><p class="meta">London, UK</p></div></div>
+<div class="about-profile"><img src="{{ '/assets/images/AsiriObeysekara.jpeg' | relative_url }}" alt="Profile portrait" width="144" height="144"><div><strong>Asiri (Indi) Obeysekara</strong><p>Software engineer · Computational physicist</p><p class="meta">London, UK</p></div></div>
+
+My full name is Asiri Indika Obeysekara, though I usually go by Indi professionally. My academic publications appear under Asiri Obeysekara and variants of my initials.
 
 I'm passionate about building software that helps us understand and solve complex problems.
 

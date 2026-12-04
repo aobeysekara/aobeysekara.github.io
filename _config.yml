@@ -14,9 +14,9 @@ remote_theme             : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin    : "contrast" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 # Site Settings
 locale                   : "en-GB"
-title                    : "Indi Obeysekara"
+title                    : "Asiri (Indi) Obeysekara"
 title_separator          : "·"
-name                     : &name "Indi (Asiri) Obeysekara"
+name                     : &name "Asiri (Indi) Obeysekara"
 description              : "Software engineering, scientific computing, simulation and AI"
 url                      : "https://aobeysekara.github.io"
 baseurl                  : "/"
@@ -99,7 +99,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "Indi (Asiri) Obeysekara"
+  name             : "Asiri (Indi) Obeysekara"
   avatar           : "/assets/images/AsiriObeysekara.jpeg"
   bio              : "Staff Engineer · software systems, simulation and computational physics"
   location         : "London, UK"

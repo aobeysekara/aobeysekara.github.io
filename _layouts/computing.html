@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
+{% if page.home %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","@id":"https://aobeysekara.github.io/#person","name":"Asiri Indika Obeysekara","alternateName":["Asiri (Indi) Obeysekara","Asiri Obeysekara","Indi Obeysekara"],"url":"https://aobeysekara.github.io/","sameAs":["https://github.com/aobeysekara","https://www.linkedin.com/in/aobeysekara","https://scholar.google.com/citations?user=p4oWWqQAAAAJ"]}
+</script>
+{% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
@@ -13,7 +18,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead"><div class="shell masthead-inner">
-<a class="brand" href="{{ '/' | relative_url }}"><strong>Indi Obeysekara</strong><small>Engineering &amp; computational science</small></a>
+<a class="brand" href="{{ '/' | relative_url }}"><strong>Asiri (Indi) Obeysekara</strong><small>Engineering &amp; computational science</small></a>
 <nav aria-label="Main navigation">
 {% assign nav = "Software:/software/,Research:/research/,Publications:/publications/,About:/about/" | split: "," %}
 {% for item in nav %}{% assign pair = item | split: ":" %}<a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>{% endfor %}
@@ -23,5 +28,5 @@
 <header class="page-heading"><p class="eyebrow">{{ page.kicker | default: "Engineering / Science / Computation" }}</p><h1>{{ page.title | escape }}</h1>{% if page.intro %}<p class="lead">{{ page.intro | escape }}</p>{% endif %}</header>
 <div class="{% if page.wide %}wide{% else %}prose{% endif %}">{{ content }}</div>
 {% endif %}</main>
-<footer><div class="shell footer-inner"><div><strong>Indi (Asiri) Obeysekara</strong><p>Software engineering · Scientific computing · London, UK</p></div><div class="social">{% for link in site.author.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</div></div></footer>
+<footer><div class="shell footer-inner"><div><strong>Asiri (Indi) Obeysekara</strong><p>Software engineering · Scientific computing · London, UK</p></div><div class="social">{% for link in site.author.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</div></div></footer>
 </body></html>
