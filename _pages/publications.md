@@ -1,12 +1,9 @@
 ---
-layout: splash
-permalink: /publications/
+layout: computing
 title: "Publications"
-excerpt: ""
-header:
-  overlay_image: /assets/images/japan.jpg
+permalink: /publications/
+kicker: "Research / Bibliography"
 ---
-
 For a broader publication list and current citation metrics, see
 [Google Scholar](https://scholar.google.com/citations?user=p4oWWqQAAAAJ&hl=en).
 
