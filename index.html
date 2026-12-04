@@ -1,30 +1,21 @@
 ---
-layout: splash
+layout: computing
+title: "Software, science and computation"
 permalink: /
-title: ""
-header:
-  overlay_image: /assets/images/yose1.jpg
-  overlay_filter: 0.3
-excerpt: "Software engineering, scientific computing and AI."
-feature_row:
-  - image_path: /assets/images/AsiriObeysekara.jpeg
-    title: "About"
-    excerpt: "A little about me and the problems I enjoy working on."
-    url: /about
-    btn_label: "Read more"
-    btn_class: "btn--primary"
-  - image_path: /assets/images/hpc.png
-    title: "Projects"
-    excerpt: "Experiments in software, collaborative AI tooling and scientific computing."
-    url: /projects
-    btn_label: "See projects"
-    btn_class: "btn--primary"
-  - image_path: /assets/images/FPC_vort3D.gif
-    title: "Research"
-    excerpt: "Numerical methods, computational physics and high-performance computing."
-    url: /research
-    btn_label: "Research background"
-    btn_class: "btn--primary"
+home: true
 ---
-
-{% include feature_row %}
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow">Engineering / Science / Computation</p><h1>Exploring complex systems through computation.</h1><p class="lead">I'm a software engineer with a background in computational physics. I'm interested in how software helps us understand, simulate and solve complex problems.</p><div class="hero-links"><a href="{{ '/software/' | relative_url }}">Software →</a><a href="{{ '/research/' | relative_url }}">Research →</a></div><p class="meta">London, UK · <a href="https://github.com/aobeysekara">GitHub</a> · <a href="https://scholar.google.com/citations?user=p4oWWqQAAAAJ&amp;hl=en">Scholar</a></p></div>
+{% include computing-animation.html id="vortex" src="/assets/images/FPC_vort3D.gif" label="Vortical structures / CFD" alt="Animated three-dimensional visualisation of vortical structures in a fluid flow simulation." caption="Three-dimensional flow visualisation from my research." hero=true %}
+</section>
+<section class="section"><header class="section-heading"><div><p class="eyebrow">01 / Areas of interest</p><h2>From algorithms to systems.</h2></div></header>
+<div class="interest-grid">
+<article><span class="mono">01.1</span><h3>Software engineering</h3><p>Software architecture, distributed systems, data foundations and dependable interfaces.</p></article>
+<article><span class="mono">01.2</span><h3>High-performance computing</h3><p>Parallel algorithms, cloud HPC, computational performance and scalable execution.</p></article>
+<article><span class="mono">01.3</span><h3>Scientific software &amp; research</h3><p>Numerical methods, physical modelling, mesh adaptivity, simulation and reproducibility.</p></article>
+<article><span class="mono">01.4</span><h3>AI systems</h3><p>Agent collaboration, intelligent engineering workflows and the evidence behind computational results.</p></article>
+</div></section>
+<section class="section"><header class="section-heading"><div><p class="eyebrow">02 / Building</p><h2>Selected software</h2></div><a href="{{ '/software/' | relative_url }}">Software &amp; projects →</a></header>{% include computing-projects.html %}</section>
+<section class="section"><header class="section-heading"><div><p class="eyebrow">03 / Investigating</p><h2>Computational research</h2></div><a href="{{ '/research/' | relative_url }}">Research →</a></header><p class="section-intro">A selection of numerical experiments from my computational physics research.</p>{% include computing-gallery.html %}</section>
+<section class="section"><header class="section-heading"><div><p class="eyebrow">04 / Publications</p><h2>Selected research papers</h2></div><a href="{{ '/publications/' | relative_url }}">All publications →</a></header>{% include computing-papers.html %}</section>
+<section class="section personal-strip"><div><p class="eyebrow">05 / Away from the computer</p><h2>Curiosity extends beyond software.</h2><p>I enjoy photography and exploring the world outside computation.</p><a href="{{ '/about/' | relative_url }}">A little about me →</a></div><img src="{{ '/assets/images/japan.jpg' | relative_url }}" alt="Photograph from the existing personal website" loading="lazy"></section>
