@@ -1,10 +1,24 @@
-<div class="research-grid">
-<article>
-{% include computing-animation.html id="fracture" src="https://multifluids.github.io/assets/images/fracture-growth.gif" label="Fracture growth" alt="Fractures forming and growing in porous rock as fluid pressure increases." caption="Pressure-driven fracture growth in a porous medium." source="https://multifluids.github.io/examples/" %}
-<p class="mono">Coupled mechanics / Porous media</p><h3>Fluid–rock interaction</h3><p>Investigating how fluid pressure and solid deformation interact in fractured media, using immersed-body methods and adaptive meshes.</p><a href="https://doi.org/10.1016/j.compgeo.2018.07.009">Related journal paper ↗</a>
-</article>
-<article>
-{% include computing-animation.html id="droplets" src="https://multifluids.github.io/assets/images/cough2D_combined.gif" label="Droplet spreading" alt="Side-by-side water saturation and velocity fields in a simulation of a cough." caption="A simulated cough over 0.026 seconds: water saturation (left), velocity (right)." source="https://multifluids.github.io/examples/" %}
-<p class="mono">Multiphase flow / Interface capturing</p><h3>Inertia-dominated flow</h3><p>Numerical simulation of droplet spreading, resolving fluid motion and interfaces at small scales. This example is from the RAMP7 project.</p><a href="https://doi.org/10.1016/j.advengsoft.2021.103044">Related numerical methods ↗</a>
-</article>
-</div><p class="meta credit">My fracture and droplet research visualisations, originally published on the <a href="https://multifluids.github.io/examples/">IC-FERST applications page</a> at Imperial College London.</p>
+{% if include.compact %}
+<div class="gallery compact-gallery">
+  {% include computing-animation.html id="home-vortex" src="/assets/images/FPC_vort3D.gif" label="Vortical structures" alt="Three-dimensional visualisation of vortical structures in a fluid flow simulation." compact=true %}
+  {% include computing-animation.html id="home-fracture" src="https://multifluids.github.io/assets/images/fracture-growth.gif" label="Fracture growth" alt="Fractures forming in a porous medium as fluid pressure increases." compact=true %}
+  {% include computing-animation.html id="home-droplets" src="https://multifluids.github.io/assets/images/cough2D_combined.gif" label="Droplet spreading" alt="Water saturation and velocity fields during a simulated cough." compact=true %}
+</div>
+<p class="meta">Fracture and droplet visualisations: <a href="https://multifluids.github.io/examples/">IC-FERST applications</a>.</p>
+{% else %}
+<div class="research-examples">
+  <article>
+    {% include computing-animation.html id="research-vortex" src="/assets/images/FPC_vort3D.gif" label="Vortical structures" alt="Three-dimensional visualisation of vortical structures in a fluid flow simulation." caption="Three-dimensional flow visualisation." %}
+    <div><h3>Computational fluid dynamics</h3><p>Numerical modelling and visualisation of flow structures in three dimensions.</p><p><a href="https://doi.org/10.1016/j.advengsoft.2021.103044">Multiphase flow and anisotropic mesh optimisation</a></p></div>
+  </article>
+  <article>
+    {% include computing-animation.html id="fracture" src="https://multifluids.github.io/assets/images/fracture-growth.gif" label="Fracture growth" alt="Fractures forming and growing in porous rock as fluid pressure increases." caption="Pressure-driven fracture growth in a porous medium." source="https://multifluids.github.io/examples/" %}
+    <div><h3>Fluid–rock interaction</h3><p>Investigating how fluid pressure and solid deformation interact in fractured media using immersed-body methods and adaptive meshes.</p><p><a href="https://doi.org/10.1016/j.compgeo.2018.07.009">Related journal paper</a></p></div>
+  </article>
+  <article>
+    {% include computing-animation.html id="droplets" src="https://multifluids.github.io/assets/images/cough2D_combined.gif" label="Droplet spreading" alt="Side-by-side water saturation and velocity fields in a simulation of a cough." caption="A simulated cough over 0.026 seconds: water saturation (left), velocity (right)." source="https://multifluids.github.io/examples/" %}
+    <div><h3>Inertia-dominated flow</h3><p>Numerical simulation of droplet spreading, resolving fluid motion and interfaces at small scales.</p><p><a href="https://doi.org/10.1016/j.advengsoft.2021.103044">Related numerical methods</a></p></div>
+  </article>
+</div>
+<p class="meta">My fracture and droplet research visualisations were originally published on the <a href="https://multifluids.github.io/examples/">IC-FERST applications page</a> at Imperial College London.</p>
+{% endif %}
